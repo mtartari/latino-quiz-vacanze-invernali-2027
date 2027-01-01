@@ -291,8 +291,8 @@ const QUIZ_DAYS = [
           "Villa flammā vastātur.",
           "Oppidum bellō vastābātur.",
         ],
-        correct: 2,
-        mnemonic: "**Gladio** finisce in -O senza preposizione: è un ablativo di [blue]mezzo[/blue], quindi \"con la spada\"."
+        correct: 0,
+        mnemonic: ""
       }
     ]
   }
