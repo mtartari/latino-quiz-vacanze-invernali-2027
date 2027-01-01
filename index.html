@@ -147,6 +147,7 @@
   // **bold**  and  [red]text[/red]  (red, blue, green, orange, purple)
   function fmt(text) {
     var h = String(text).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    h = h.replace(/\n/g, "<br>");
     h = h.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
     h = h.replace(/\[(red|blue|green|orange|purple)\](.+?)\[\/\1\]/g, '<span class="c-$1">$2</span>');
     return h;
