@@ -61,31 +61,31 @@ const QUIZ_DAYS = [
         q: "Qual è il nominativo plurale di \"rosa\"?",
         options: ["rosam", "rosae", "rosas", "rosarum"],
         correct: 1,
-        mnemonic: "Una rosa, due rosAE. La -ae è il plurale."
+        mnemonic: "**-AE** è la desinenza del NO plurale per i sostantivi della 1ª declinazione (soggetto: di chi si parla?)\n\n [blue]A[/blue]ngela [blue]AE[/blue]rea l'[blue]AE[/blue]reo mentre [blue]AM[/blue]ilcare [blue]A[/blue]ggiusta l'[blue]A[/blue]ratro."
       },
       {
         q: "\"Rosam\" è in quale caso?",
         options: ["nominativo (soggetto)", "genitivo (c. specificazione)", "accusativo (c. oggetto)", "vocativo (c. vocazione)"],
         correct: 2,
-        mnemonic: "**-AM** è la desinenza dell'AC singolare per i sostantivi della prima declinazione (c. oggetto: Chi? Che Cosa?)\n\n [blue]A[/blue]ngela [blue]AE[/blue]rea l'[blue]AE[/blue]reo mentre [blue]A[/blue]milcare [blue]A[/blue]ggiusta l'[blue]A[/blue]ratro."
+        mnemonic: "**-AM** è la desinenza dell'AC singolare per i sostantivi della 1ª declinazione (c. oggetto: Chi? Che Cosa?)\n\n [blue]A[/blue]ngela [blue]AE[/blue]rea l'[blue]AE[/blue]reo mentre [blue]AM[/blue]ilcare [blue]A[/blue]ggiusta l'[blue]A[/blue]ratro."
       },
       {
         q: "Come si dice \"della ragazza\"?",
         options: ["puella", "puellam", "puellae", "puellas"],
         correct: 2,
-        mnemonic: "**-AE** è la desinenza del GE singolare per i sostantivi della prima declinazione (c. specificazione: Di chi? Di che cosa?) \n\n [blue]A[/blue]ngela [blue]AE[/blue]rea l'[blue]AE[/blue]reo mentre [blue]A[/blue]milcare [blue]A[/blue]ggiusta l'[blue]A[/blue]ratro."
+        mnemonic: "**-AE** è la desinenza del GE singolare per i sostantivi della 1ª declinazione (c. specificazione: Di chi? Di che cosa?) \n\n [blue]A[/blue]ngela [blue]AE[/blue]rea l'[blue]AE[/blue]reo mentre [blue]AM[/blue]ilcare [blue]A[/blue]ggiusta l'[blue]A[/blue]ratro."
       },
       {
         q: "Che cosa significa \"puellarum\"?",
         options: ["delle ragazze", "le ragazze", "alle ragazza", "dei ragazzi"],
         correct: 0,
-        mnemonic: "**-ARUM** è la desinenza del GE plurale per i sostantivi della prima declinazione (c. specificazione: Di chi? Di che cosa?)\n\n [blue]A[/blue]ngela [blue]AE[/blue]rea l'[blue]AE[/blue]reo mentre [blue]A[/blue]milcare [blue]A[/blue]ggiusta l'[blue]A[/blue]ratro."
+        mnemonic: "**-ARUM** è la desinenza del GE plurale per i sostantivi della 1ª declinazione (c. specificazione: Di chi? Di che cosa?)\n\n L' [blue]AE[/blue]reo no ha [blue]ARUM[/blue]adilli ma [blue]IS[/blue]trici [blue]AS[/blue]siatici [blue]AE[/blue]rodinamici ed [blue]IS[/blue]truiti."
       },
       {
-        q: "La maggior parte dei nomi della prima declinazione è...",
+        q: "La maggior parte dei nomi della 1ª declinazione è...",
         options: ["maschile", "femminile", "neutra", "tutte e tre"],
         correct: 1,
-        mnemonic: "Appartengono alla prima declinazione i sostantivi con tema in uscita -A: la maggior parte sono femminili (puella = ragazza), pochi sono maschili (nauta=marinaio); nessuno è neutro."
+        mnemonic: "Appartengono alla 1ª declinazione i sostantivi con tema in **-A**: la maggior parte sono femminili (puella = ragazza), pochi sono maschili (nauta=marinaio); nessuno è neutro."
       }
     ]
   },
@@ -97,31 +97,31 @@ const QUIZ_DAYS = [
         q: "Come si dice \"dello schiavo\"?",
         options: ["servus", "servi", "servo", "servum"],
         correct: 1,
-        mnemonic: "Il genitivo singolare dei nomi in -us è -I. Servi."
+        mnemonic: "**-I** è la desinenza del GE singolare per is sostantivi della 2ª declinazione con nominativo in **-US**.\n\n [blue]US[/blue]sciamo [blue]I[/blue]freddoliti dall'[blue]O[/blue]spedale mentre [blue]UM[/blue]berto [blue]E[/blue]ntra in [blue]O[/blue]spedale."
       },
       {
         q: "\"Dominum\" è in quale caso?",
         options: ["accusativo singolare", "nominativo singolare", "genitivo plurale", "vocativo singolare"],
         correct: 0,
-        mnemonic: "-um ha la M dell'accusativo. Oggetto = dominum."
+        mnemonic: "**-UM** è la desinenza del NO singolare per is sostantivi neutri della 2ª declinazione.\n\n [blue]UM[/blue]berto [blue]I[/blue]llumina l'[blue]O[/blue]rsetto: [blue]UM[/blue]berto [blue]UM[/blue]berto [blue]O[/blue]cchio."
       },
       {
         q: "Qual è il plurale di \"bellum\" (guerra)?",
         options: ["belli", "bellae", "bella", "bellos"],
         correct: 2,
-        mnemonic: "Il plurale dei neutri finisce in -A. Molte guerre: bellA."
+        mnemonic: "**-A** è la desinenza del NO plurale per is sostantivi neutri della 2ª declinazione.\n\n [blue]A[/blue]ngela [blue]ORUM[/blue]ai [blue]IS[/blue]terica [blue]A[/blue]ffila gli [blue]A[/blue]ghi degli [blue]IS[/blue]trici."
       },
       {
-        q: "Come chiami il padrone? \"O ___!\"",
-        options: ["dominus", "domine", "dominum", "domini"],
+        q: "La 2ª declinazione comprende ...",
+        options: ["nomi maschili, femminili e neutri", "solo nomi maschili", "nomi maschili e pochi femminili", "solo nomi maschili con tema in **-O**"],
         correct: 1,
-        mnemonic: "Il vocativo di -us è -E. Come \"Domine, aiutaci!\""
+        mnemonic: "La 2ª declinazione comprende: a) sostantivi maschili e pochi femminili con tema in **-O** e NO singolare in **-US** e GE singolare in **-I**; b) pochi nomi maschili con NO singolare in **-ER** e un solo nome maschile con NO singolare in **-IR**; c) i nomi neutri con NO singolare in **-UM**."
       },
       {
-        q: "Qual è il genitivo di \"ager\" (campo)?",
+        q: "Qual è il genitivo di \"ager\" (campo coltivato)?",
         options: ["agri", "ageri", "agro", "agrum"],
         correct: 0,
-        mnemonic: "La E scappa via: ager, agri."
+        mnemonic: "La **E** cade prima di aggiungere la declinazione del GE singolare: ager -> agri."
       }
     ]
   },
