@@ -196,47 +196,58 @@ const QUIZ_DAYS = [
   },
   {
     date: "2027-01-05",
-    title: "Ripasso: parole e frasi",
+    title: "Indicativo presente e imperfetto, infinito presente (attivo e passivo)",
     questions: [
       {
-        q: "Che cosa significa \"aqua\"?",
-        options: ["acqua", "fuoco", "terra", "campo"],
+        q: "Completa la frase con le espressioni giuste: \"L’indicativo imperfetto si forma dal tema del ____ seguito dai suffissi ____ (1ª e 2ª coniugazione) e ____ (3ª e 4ª coniugazione) e dalle ____ personali\"",
+        options: [
+          "presente, -ba-, -ēba-, desinenze",
+          "imperfetto, -ba-, -ēba-, desinenze",
+          "presente, -ba-, -ēba-, coniugazioni",
+          "presente, -ba-, -iēba-, desinenze"
+        ],
         correct: 0,
-        mnemonic: "Aqua: pensa all'ACQUArio, la casa dell'acqua."
+        mnemonic: ""
       },
       {
-        q: "Traduci: Puella rosam amat.",
+        q: "Quali delle seguenti affermazioni è vera?",
         options: [
-          "La rosa ama la ragazza.",
-          "La ragazza ama la rosa.",
-          "Le ragazze amano la rosa.",
-          "La ragazza ama le rose."
+          "Senza consultare il dizionario non possiamo sapere se una forma verbale all’imperfetto attivo appartiene alla 3ª o alla 4ª coniugazione",
+          "Senza consultare il dizionario non possiamo sapere se una forma verbale all’imperfetto attivo appartiene alla 2ª o alla 3ª coniugazione",
+          "Nell’imperfetto la desinenza di 1a persona singolare attiva è -m, mentre nell’indicativo presente è -um.",
+          "Le desinenze personali dell’indicativo presente ed imperfetto sono le stesse nella forma attiva ma non in quella passiva"
         ],
         correct: 1,
-        mnemonic: "Puella non ha la M: è il soggetto. Rosam ha la M: è l'oggetto."
+        mnemonic: ""
       },
       {
-        q: "Quale caso si usa per il SOGGETTO?",
-        options: ["accusativo", "genitivo", "nominativo", "vocativo"],
-        correct: 2,
-        mnemonic: "Nominativo = NOMINA chi fa l'azione. Chi lo fa? Nominativo."
-      },
-      {
-        q: "Traduci: Servi dominum laudant.",
-        options: [
-          "Il padrone loda gli schiavi.",
-          "Lo schiavo loda il padrone.",
-          "Gli schiavi lodano il padrone.",
-          "Gli schiavi lodano i padroni."
-        ],
-        correct: 2,
-        mnemonic: "Servi (-i, molti) + laudANT (-nt, essi). Dominum = oggetto."
-      },
-      {
-        q: "In \"Agricola puellam vocat\", quale parola è il complemento oggetto?",
-        options: ["agricola", "puellam", "vocat", "non c'è"],
+        q: "Quale suffisso ricorre sempre in tutte le quattro coniugazioni per formare l’imperfetto?",
+        options: ["-ē-", "-bā-", "la vocale tematica"],
         correct: 1,
-        mnemonic: "Cerca la -M! Puellam = la ragazza che viene chiamata."
+        mnemonic: ""
+      },
+      {
+        q: "Completa la frase latina \"Pulchras coronas ______ praebebāmus\", usando la parola \"dea\" nel caso e numero opportuni:",
+        options: ["deā", "deas", "deae", "deorum"],
+        correct: 2,
+        mnemonic: ""
+      },
+      {
+        q: "L’infinito presente in forma attiva \"Uccidere\" e in forma passiva \"Essere ucciso\" si traducono:",
+        options: [
+          "necāre e necāri",
+          "neco e necor",
+          "necāre e neci",
+          "non è possibile fare il passivo di un infinito"
+        ],
+        correct: 0,
+        mnemonic: "Il verbo \"neco, necas, -āre = uccidere\" è un verbo della 1ª coniugazione, quindi l’infinito presente passivo si forma togliendo \"**-re**\" ed aggiungendo \"**-ri**\""
+      },
+      {
+        q: "Nella frase latina \"______ saepe, amīcae, longas epistŭlas\" scegli l’alternativa corretta:",
+        options: ["Scribĭtis", "Scribimĭni", "Scribēbantur", "Scribēbar"],
+        correct: 0,
+        mnemonic: "Il verbo \"scribo, -is, scriběre = scrivere\" è della 3ª coniugazione. Scribĭtis significa \"voi scrivete\", Scribimĭni significa \"voi siete scritti\", Scribēbantur significa \"essi erano scritti\" e Scribēbar significa \"io ero scritto\". La frase corretta si traduce: \"O amiche, (voi) scrivete spesso lunghe lettere\""
       }
     ]
   },
