@@ -25,25 +25,25 @@ const QUIZ_DAYS = [
         q: "Che cosa significa \"sumus\"?",
         options: ["io sono", "tu sei", "noi siamo", "essi sono"],
         correct: 2,
-        mnemonic: "**-mus** è la desinenza personale della prima persona plurale NOI.\n\n Le [blue]O[/blue]che [blue]S[/blue]occorrono le [blue]T[/blue]ortore con [blue]MUS[/blue]schio e [blue]TIS[/blue]ane [blue]NT[/blue]oniche."
+        mnemonic: "**-MUS** è la desinenza personale della 1ª persona plurale NOI.\n\n Le [blue]O[/blue]che [blue]S[/blue]occorrono le [blue]T[/blue]ortore con [blue]MUS[/blue]schio e [blue]TIS[/blue]ane [blue]NT[/blue]oniche."
       },
       {
         q: "Che cosa significa \"sunt\"?",
         options: ["essi sono", "egli è", "tu sei", "noi siamo"],
         correct: 0,
-        mnemonic: "**-nt** è la desinenza personale della terza persona plurale ESSI.\ne Le Oche Soccorrono le Tortore con MUSschio e TISane NToniche."
+        mnemonic: "**-NT** è la desinenza personale della 3ª persona plurale ESSI.\n\n Le [blue]O[/blue]che [blue]S[/blue]occorrono le [blue]T[/blue]ortore con [blue]MUS[/blue]schio e [blue]TIS[/blue]ane [blue]NT[/blue]oniche."
       },
       {
         q: "Che cosa significa \"es\"?",
         options: ["egli è", "io sono", "tu sei", "voi siete"],
         correct: 2,
-        mnemonic: "Es è cortissimo, come \"tu\". Es = tu sei."
+        mnemonic: "**-S** è la desinenza personale della 2ª persona singolare TU.\n\n Le [blue]O[/blue]che [blue]S[/blue]occorrono le [blue]T[/blue]ortore con [blue]MUS[/blue]schio e [blue]TIS[/blue]ane [blue]NT[/blue]oniche."
       },
       {
         q: "Quale parola significa \"voi siete\"?",
         options: ["est", "estis", "sumus", "sum"],
         correct: 1,
-        mnemonic: "Estis ha una S in più, per più persone: VOI."
+        mnemonic: "**-TIS** è la desinenza personale della 2ª persona plurale VOI.\n\n Le [blue]O[/blue]che [blue]S[/blue]occorrono le [blue]T[/blue]ortore con [blue]MUS[/blue]schio e [blue]TIS[/blue]ane [blue]NT[/blue]oniche."
       },
       {
         q: "Completa: Ego ___ puella. (Io sono una ragazza.)",
