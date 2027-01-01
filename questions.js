@@ -31,19 +31,19 @@ const QUIZ_DAYS = [
         q: "Che cosa significa \"sunt\"?",
         options: ["essi sono", "egli è", "tu sei", "noi siamo"],
         correct: 0,
-        mnemonic: "**-nt** è la desinenza personale della terza persona plurale ESSI.\n\n Le Oche Soccorrono le Tortore con MUSschio e TISane NToniche."
+        mnemonic: "**-nt** è la desinenza personale della terza persona plurale ESSI.\n\n Le [blue]O[/blue]che [blue]S[/blue]occorrono le [blue]T[/blue]ortore con [blue]MUS[/blue]schio e [blue]TIS[/blue]ane [blue]NT[/blue]oniche."
       },
       {
         q: "Che cosa significa \"es\"?",
         options: ["egli è", "io sono", "tu sei", "voi siete"],
         correct: 2,
-        mnemonic: "**-s** è la desinenza personale della seconda persona singolare TU.\n\n Le Oche Soccorrono le Tortore con MUSschio e TISane NToniche."
+        mnemonic: "**-s** è la desinenza personale della seconda persona singolare TU.\n\n Le [blue]O[/blue]che [blue]S[/blue]occorrono le [blue]T[/blue]ortore con [blue]MUS[/blue]schio e [blue]TIS[/blue]ane [blue]NT[/blue]oniche."
       },
       {
         q: "Quale parola significa \"voi siete\"?",
         options: ["est", "estis", "sumus", "sum"],
         correct: 1,
-        mnemonic: "**-tis** è la desinenza personale della seconda persona plurale VI.\ne\n Le Oche Soccorrono le Tortore con MUSschio e TISane NToniche."
+        mnemonic: "**-tis** è la desinenza personale della seconda persona plurale VI.\n\n Le [blue]O[/blue]che [blue]S[/blue]occorrono le [blue]T[/blue]ortore con [blue]MUS[/blue]schio e [blue]TIS[/blue]ane [blue]NT[/blue]oniche."
       },
       {
         q: "Completa: Ego ___ puella. (Io sono una ragazza.)",
