@@ -25,7 +25,7 @@ const QUIZ_DAYS = [
         q: "Che cosa significa \"sumus\"?",
         options: ["io sono", "tu sei", "noi siamo", "essi sono"],
         correct: 2,
-        mnemonic: "**-mus** è la desinenza personale della prima persona plurale NOI.\ne Le [blue]O[/blue]che [blue]S[/blue]occorrono le [blue]Tortore[/blue] con [blue]MUS[/blue]schio e [blue]TIS[/blue]ane [blue]NT[/blue]oniche."
+        mnemonic: "**-mus** è la desinenza personale della prima persona plurale NOI.\n\n Le [blue]O[/blue]che [blue]S[/blue]occorrono le [blue]T[/blue]ortore con [blue]MUS[/blue]schio e [blue]TIS[/blue]ane [blue]NT[/blue]oniche."
       },
       {
         q: "Che cosa significa \"sunt\"?",
