@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quiz di latino</title>
+<style>
+  :root {
+    --bg: #f4f1e8;
+    --card: #fbf9f3;
+    --text: #25303b;
+    --muted: #5b6770;
+    --line: #c9d3d8;
+    --accent: #3d6f8e;
+    --accent-dark: #2d5670;
+    --good-bg: #dcefdc;
+    --good-line: #2f7d3b;
+    --bad-bg: #fbe6cf;
+    --bad-line: #b4540a;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: Verdana, Tahoma, "Trebuchet MS", Arial, sans-serif;
+    font-size: 20px;
+    line-height: 1.7;
+    letter-spacing: 0.03em;
+    word-spacing: 0.12em;
+  }
+  main { max-width: 640px; margin: 0 auto; padding: 16px 16px 48px; }
+  h1 { font-size: 1.4rem; margin: 8px 0 4px; }
+  .topic { color: var(--muted); margin: 0 0 16px; font-size: 1rem; }
+
+  .days { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+  .days button {
+    flex: 1 1 auto; min-width: 88px; min-height: 56px;
+    font: inherit; font-size: 1rem; letter-spacing: inherit;
+    background: var(--card); color: var(--text);
+    border: 2px solid var(--line); border-radius: 14px; cursor: pointer;
+  }
+  .days button[aria-current="true"] {
+    background: var(--accent); color: #fff; border-color: var(--accent-dark); font-weight: bold;
+  }
+
+  .card {
+    background: var(--card); border: 2px solid var(--line);
+    border-radius: 18px; padding: 20px 18px;
+  }
+  .progress { color: var(--muted); font-size: 1rem; margin: 0 0 8px; }
+  .bar { height: 10px; background: var(--line); border-radius: 6px; overflow: hidden; margin-bottom: 16px; }
+  .bar div { height: 100%; background: var(--accent); width: 0; transition: width .3s; }
+  .question { font-size: 1.3rem; font-weight: bold; margin: 0 0 16px; line-height: 1.5; }
+
+  .options { display: grid; gap: 12px; }
+  .option {
+    display: flex; align-items: center; gap: 12px; text-align: left;
+    width: 100%; min-height: 68px; padding: 12px 16px;
+    font: inherit; letter-spacing: inherit; color: var(--text);
+    background: #fff; border: 3px solid var(--line); border-radius: 14px; cursor: pointer;
+  }
+  .option:hover:not(:disabled) { border-color: var(--accent); }
+  .option:disabled { cursor: default; }
+  .letter {
+    flex: none; width: 36px; height: 36px; border-radius: 50%;
+    background: var(--bg); border: 2px solid var(--line);
+    display: grid; place-items: center; font-weight: bold; font-size: .95rem;
+  }
+  .option.correct { background: var(--good-bg); border-color: var(--good-line); }
+  .option.wrong { background: var(--bad-bg); border-color: var(--bad-line); }
+  .option .mark { margin-left: auto; font-size: 1.6rem; font-weight: bold; }
+  .option.correct .mark { color: var(--good-line); }
+  .option.wrong .mark { color: var(--bad-line); }
+
+  .feedback { margin: 0 0 12px; border-radius: 14px; padding: 14px 16px; border: 3px solid; }
+  .feedback.good { background: var(--good-bg); border-color: var(--good-line); }
+  .feedback.bad { background: var(--bad-bg); border-color: var(--bad-line); }
+  .feedback .head { font-weight: bold; font-size: 1.2rem; margin: 0; }
+  .feedback p { margin: 6px 0 0; }
+  .hook { margin-top: 12px; padding-top: 10px; border-top: 2px dashed rgba(0,0,0,.2); }
+
+  .primary {
+    display: block; width: 100%; min-height: 64px; margin: 0 0 16px;
+    font: inherit; font-weight: bold; letter-spacing: inherit;
+    background: var(--accent); color: #fff; border: 0; border-radius: 14px; cursor: pointer;
+  }
+  .primary:hover { background: var(--accent-dark); }
+  button:focus-visible { outline: 4px solid #e0a100; outline-offset: 2px; }
+
+  .score { font-size: 2.6rem; font-weight: bold; text-align: center; margin: 8px 0; }
+  .center { text-align: center; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Quiz di latino</h1>
+  <p class="topic" id="topic"></p>
+  <nav class="days" id="days" aria-label="Scegli il giorno"></nav>
+
+  <section class="card" id="quiz" hidden>
+    <p class="progress" id="progress"></p>
+    <div class="bar"><div id="barfill"></div></div>
+    <p class="question" id="question"></p>
+    <div id="feedback" aria-live="polite"></div>
+    <button class="primary" id="next" hidden></button>
+    <div class="options" id="options"></div>
+  </section>
+
+  <section class="card center" id="result" hidden>
+    <p class="progress">Il tuo risultato</p>
+    <div class="score" id="score"></div>
+    <p id="resultmsg"></p>
+    <button class="primary" id="again">Riprova questo giorno</button>
+  </section>
+</main>
+
+<script src="questions.js"></script>
+<script>
+(function () {
+  var MONTHS = ["gen","feb","mar","apr","mag","giu","lug","ago","set","ott","nov","dic"];
+  var LETTERS = ["A", "B", "C", "D"];
+
+  var daysEl = document.getElementById("days");
+  var topicEl = document.getElementById("topic");
+  var quizEl = document.getElementById("quiz");
+  var resultEl = document.getElementById("result");
+  var progressEl = document.getElementById("progress");
+  var barEl = document.getElementById("barfill");
+  var questionEl = document.getElementById("question");
+  var optionsEl = document.getElementById("options");
+  var feedbackEl = document.getElementById("feedback");
+  var nextEl = document.getElementById("next");
+
+  var dayIndex = 0, qIndex = 0, score = 0;
+
+  function label(date) {
+    var p = date.split("-");
+    return parseInt(p[2], 10) + " " + MONTHS[parseInt(p[1], 10) - 1];
+  }
+
+  function todayIndex() {
+    var d = new Date();
+    var t = d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2);
+    if (t <= QUIZ_DAYS[0].date) return 0;
+    for (var i = 0; i < QUIZ_DAYS.length; i++) if (QUIZ_DAYS[i].date === t) return i;
+    return QUIZ_DAYS.length - 1;
+  }
+
+  function buildDayButtons() {
+    daysEl.innerHTML = "";
+    QUIZ_DAYS.forEach(function (day, i) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.textContent = "Giorno " + (i + 1) + " · " + label(day.date);
+      b.setAttribute("aria-current", i === dayIndex ? "true" : "false");
+      b.onclick = function () { startDay(i); };
+      daysEl.appendChild(b);
+    });
+  }
+
+  function startDay(i) {
+    dayIndex = i; qIndex = 0; score = 0;
+    buildDayButtons();
+    topicEl.textContent = "Giorno " + (i + 1) + ": " + QUIZ_DAYS[i].title;
+    resultEl.hidden = true;
+    quizEl.hidden = false;
+    showQuestion();
+  }
+
+  function showQuestion() {
+    var qs = QUIZ_DAYS[dayIndex].questions;
+    var q = qs[qIndex];
+    progressEl.textContent = "Domanda " + (qIndex + 1) + " di " + qs.length;
+    barEl.style.width = (qIndex / qs.length * 100) + "%";
+    questionEl.textContent = q.q;
+    feedbackEl.innerHTML = "";
+    nextEl.hidden = true;
+    optionsEl.innerHTML = "";
+    q.options.forEach(function (text, i) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "option";
+      b.innerHTML = '<span class="letter"></span><span class="txt"></span><span class="mark" aria-hidden="true"></span>';
+      b.querySelector(".letter").textContent = LETTERS[i];
+      b.querySelector(".txt").textContent = text;
+      b.onclick = function () { answer(i); };
+      optionsEl.appendChild(b);
+    });
+  }
+
+  function answer(chosen) {
+    var qs = QUIZ_DAYS[dayIndex].questions;
+    var q = qs[qIndex];
+    var ok = chosen === q.correct;
+    if (ok) score++;
+
+    var btns = optionsEl.querySelectorAll(".option");
+    btns.forEach(function (b, i) {
+      b.disabled = true;
+      if (i === q.correct) {
+        b.classList.add("correct");
+        b.querySelector(".mark").textContent = "✔";
+      } else if (i === chosen) {
+        b.classList.add("wrong");
+        b.querySelector(".mark").textContent = "✘";
+      }
+    });
+
+    var box = document.createElement("div");
+    box.className = "feedback " + (ok ? "good" : "bad");
+    var head = document.createElement("p");
+    head.className = "head";
+    head.textContent = ok ? "✔ Giusto! Bravo!" : "✘ Non proprio. Va bene così!";
+    box.appendChild(head);
+    if (!ok) {
+      var c = document.createElement("p");
+      c.textContent = "La risposta giusta è " + LETTERS[q.correct] + ": " + q.options[q.correct];
+      box.appendChild(c);
+    }
+    var hook = document.createElement("p");
+    hook.className = "hook";
+    hook.textContent = "💡 Trucco per ricordare: " + q.mnemonic;
+    box.appendChild(hook);
+    feedbackEl.innerHTML = "";
+    feedbackEl.appendChild(box);
+
+    barEl.style.width = ((qIndex + 1) / qs.length * 100) + "%";
+    nextEl.textContent = qIndex + 1 < qs.length ? "Prossima domanda →" : "Vedi il risultato →";
+    nextEl.hidden = false;
+    
+    quizEl.scrollIntoView({ block: "start" });
+  }
+
+  nextEl.onclick = function () {
+    var total = QUIZ_DAYS[dayIndex].questions.length;
+    qIndex++;
+    if (qIndex < total) { showQuestion(); window.scrollTo(0, 0); }
+    else showResult(total);
+  };
+
+  function showResult(total) {
+    quizEl.hidden = true;
+    resultEl.hidden = false;
+    document.getElementById("score").textContent = score + " / " + total;
+    var msg;
+    if (score === total) msg = "🌟 Perfetto! Ottimo lavoro!";
+    else if (score >= total - 1) msg = "Bravissimo! Quasi perfetto.";
+    else if (score >= Math.ceil(total / 2)) msg = "Bel lavoro! Riprova per fare ancora meglio.";
+    else msg = "Bell'impegno! Ripetere aiuta a ricordare. Riprova.";
+    document.getElementById("resultmsg").textContent = msg;
+    window.scrollTo(0, 0);
+  }
+
+  document.getElementById("again").onclick = function () { startDay(dayIndex); };
+
+  startDay(todayIndex());
+})();
+</script>
+</body>
+</html>
