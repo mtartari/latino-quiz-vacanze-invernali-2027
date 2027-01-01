@@ -142,7 +142,7 @@ const QUIZ_DAYS = [
   },
   {
     date: "2027-01-04",
-    title: "Presente: Particolarita della prima declinazione",
+    title: "Particolarità della prima declinazione",
     questions: [
       {
         q: "Come si dice \"A Roma e ad Atene\" (complemento di stato in luogo)?",
