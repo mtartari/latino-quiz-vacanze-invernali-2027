@@ -49,7 +49,7 @@ const QUIZ_DAYS = [
         q: "Completa: Ego ___ puella. (Io sono una ragazza.)",
         options: ["es", "est", "sum", "sunt"],
         correct: 2,
-        mnemonic: "EGO + SUM. Parlano tutti e due di ME: Ego sum."
+        mnemonic: ""
       }
     ]
   },
@@ -61,7 +61,7 @@ const QUIZ_DAYS = [
         q: "Qual è il nominativo plurale di \"rosa\"?",
         options: ["rosam", "rosae", "rosas", "rosarum"],
         correct: 1,
-        mnemonic: "**-AE** è la desinenza del NO plurale per i sostantivi della 1ª declinazione (soggetto: di chi si parla?)\n\n [blue]A[/blue]ngela [blue]AE[/blue]rea l'[blue]AE[/blue]reo mentre [blue]AM[/blue]ilcare [blue]A[/blue]ggiusta l'[blue]A[/blue]ratro."
+        mnemonic: "**-AE** è la desinenza del NO plurale per i sostantivi della 1ª declinazione (soggetto: di chi si parla?)\n\n L' [blue]AE[/blue]reo non ha [blue]ARUM[/blue]adilli ma [blue]IS[/blue]trici [blue]AS[/blue]siatici [blue]AE[/blue]rodinamici ed [blue]IS[/blue]truiti."
       },
       {
         q: "\"Rosam\" è in quale caso?",
@@ -79,7 +79,7 @@ const QUIZ_DAYS = [
         q: "Che cosa significa \"puellarum\"?",
         options: ["delle ragazze", "le ragazze", "alle ragazze", "dei ragazzi"],
         correct: 0,
-        mnemonic: "**-ARUM** è la desinenza del GE plurale per i sostantivi della 1ª declinazione (c. specificazione: Di chi? Di che cosa?)\n\n L' [blue]AE[/blue]reo no ha [blue]ARUM[/blue]adilli ma [blue]IS[/blue]trici [blue]AS[/blue]siatici [blue]AE[/blue]rodinamici ed [blue]IS[/blue]truiti."
+        mnemonic: "**-ARUM** è la desinenza del GE plurale per i sostantivi della 1ª declinazione (c. specificazione: Di chi? Di che cosa?)\n\n L' [blue]AE[/blue]reo non ha [blue]ARUM[/blue]adilli ma [blue]IS[/blue]trici [blue]AS[/blue]siatici [blue]AE[/blue]rodinamici ed [blue]IS[/blue]truiti."
       },
       {
         q: "La maggior parte dei nomi della 1ª declinazione è...",
@@ -103,7 +103,7 @@ const QUIZ_DAYS = [
         q: "\"Dominum\" è in quale caso?",
         options: ["accusativo singolare", "nominativo singolare", "genitivo plurale", "vocativo singolare"],
         correct: 0,
-        mnemonic: "**-UM** è la desinenza del NO singolare per i sostantivi neutri della 2ª declinazione.\n\n [blue]UM[/blue]berto [blue]I[/blue]llumina l'[blue]O[/blue]rsetto: [blue]UM[/blue]berto [blue]UM[/blue]berto [blue]O[/blue]cchio."
+        mnemonic: "Il lemma è **Dominus, -i, m.** e **-UM** è la desinenza dell'AC singolare per i sostantivi maschili e femminili della 2ª declinazione con tema in **-O**.\n\n [blue]US[/blue]sciamo [blue]I[/blue]freddoliti dall'[blue]O[/blue]spedale mentre [blue]UM[/blue]berto [blue]E[/blue]ntra in [blue]O[/blue]spedale."
       },
       {
         q: "Qual è il plurale di \"bellum\" (guerra)?",
@@ -118,11 +118,17 @@ const QUIZ_DAYS = [
         mnemonic: "La 2ª declinazione comprende: a) sostantivi maschili e pochi femminili con tema in **-O** e NO singolare in **-US** e GE singolare in **-I**; b) pochi nomi maschili con NO singolare in **-ER** e un solo nome maschile con NO singolare in **-IR**; c) i nomi neutri con NO singolare in **-UM**."
       },
       {
-        q: "Qual è il genitivo di \"ager\" (campo coltivato)?",
+        q: "Qual è il genitivo singolare di \"ager\" (campo coltivato)?",
         options: ["agri", "ageri", "agro", "agrum"],
         correct: 0,
         mnemonic: "La **E** cade prima di aggiungere la declinazione del GE singolare: ager -> agri."
-      }
+      },
+      {
+        q: "Qual'è la traduzione corretta della frase \"Nauta puellam dono delectat\"? (\"Delectāre = rallegrare\", \"Donum= regalo, dono\")",
+        options: ["Il marinaio rallegra la ragazza con dei doni", "Il marinaio rallegra la ragazza con un dono", "Il marinaio dona alla ragazza un dono", "Il marinaio dona alla ragazza delle delizie"],
+        correct: 1,
+        mnemonic: "**-O** è la desinenza dell'AB singolare per i sostantivi neutri della 2ª declinazione e **dono** è AB semplice per complemento di mezzo (inanimato).\n\n [blue]UM[/blue]berto [blue]I[/blue]llumina l'[blue]O[/blue]rsetto: [blue]UM[/blue]berto [blue]UM[/blue]berto [blue]O[/blue]cchio."
+      },
     ]
   },
   {
