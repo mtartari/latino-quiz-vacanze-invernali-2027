@@ -90,6 +90,12 @@
 
   .score { font-size: 2.6rem; font-weight: bold; text-align: center; margin: 8px 0; }
   .center { text-align: center; }
+  strong { font-weight: 800; }
+  .c-red { color: #b3261e; font-weight: bold; }
+  .c-blue { color: #1f5f8b; font-weight: bold; }
+  .c-green { color: #1f6b2c; font-weight: bold; }
+  .c-orange { color: #a04a06; font-weight: bold; }
+  .c-purple { color: #6b3fa0; font-weight: bold; }
   [hidden] { display: none !important; }
 </style>
 </head>
@@ -135,6 +141,14 @@
 
   var dayIndex = 0, qIndex = 0, score = 0;
 
+  // **bold**  and  [red]text[/red]  (red, blue, green, orange, purple)
+  function fmt(text) {
+    var h = String(text).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    h = h.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+    h = h.replace(/\[(red|blue|green|orange|purple)\](.+?)\[\/\1\]/g, '<span class="c-$1">$2</span>');
+    return h;
+  }
+
   function label(date) {
     var p = date.split("-");
     return parseInt(p[2], 10) + " " + MONTHS[parseInt(p[1], 10) - 1];
@@ -174,7 +188,7 @@
     var q = qs[qIndex];
     progressEl.textContent = "Domanda " + (qIndex + 1) + " di " + qs.length;
     barEl.style.width = (qIndex / qs.length * 100) + "%";
-    questionEl.textContent = q.q;
+    questionEl.innerHTML = fmt(q.q);
     feedbackEl.innerHTML = "";
     nextEl.hidden = true;
     optionsEl.innerHTML = "";
@@ -184,7 +198,7 @@
       b.className = "option";
       b.innerHTML = '<span class="letter"></span><span class="txt"></span><span class="mark" aria-hidden="true"></span>';
       b.querySelector(".letter").textContent = LETTERS[i];
-      b.querySelector(".txt").textContent = text;
+      b.querySelector(".txt").innerHTML = fmt(text);
       b.onclick = function () { answer(i); };
       optionsEl.appendChild(b);
     });
@@ -216,12 +230,12 @@
     box.appendChild(head);
     if (!ok) {
       var c = document.createElement("p");
-      c.textContent = "La risposta giusta è " + LETTERS[q.correct] + ": " + q.options[q.correct];
+      c.innerHTML = "La risposta giusta è " + LETTERS[q.correct] + ": " + fmt(q.options[q.correct]);
       box.appendChild(c);
     }
     var hook = document.createElement("p");
     hook.className = "hook";
-    hook.textContent = "💡 Trucco per ricordare: " + q.mnemonic;
+    hook.innerHTML = "💡 Trucco per ricordare: " + fmt(q.mnemonic);
     box.appendChild(hook);
     feedbackEl.innerHTML = "";
     feedbackEl.appendChild(box);
