@@ -227,7 +227,7 @@ const QUIZ_DAYS = [
         mnemonic: ""
       },
       {
-        q: "Completa la frase latina \"Pulchras coronas ______ praebebāmus\", usando la parola \"dea\" nel caso e numero opportuni:",
+        q: "Completa la frase latina \"Pulchras coronas ______ praebebāmus\", usando la parola \"dea\" nel caso e numero opportuni: (praebĕo, -es, praebēre = offrire)",
         options: ["deā", "deas", "deae", "deorum"],
         correct: 2,
         mnemonic: ""
@@ -256,43 +256,42 @@ const QUIZ_DAYS = [
     title: "Complementi in ablativo",
     questions: [
       {
-        q: "Come si esprime in latino il complemento di **mezzo** (con che cosa?)",
+        q: "Come si esprime in latino il complemento di **mezzo** (con che cosa?) quando il mezzo è inanimato?",
         options: [
-          "ablativo senza preposizione",
+          "ablativo semplice",
           "cum + ablativo",
           "per + accusativo",
           "genitivo"
         ],
         correct: 0,
-        mnemonic: "Il mezzo è uno strumento: lo usi e basta, senza preposizione. Ablativo **semplice**."
+        mnemonic: ""
       },
       {
         q: "Come si dice \"con gli amici\" (compagnia)?",
         options: ["amicis", "cum amicis", "cum amicos", "in amicis"],
         correct: 1,
-        mnemonic: "**CUM** = CON. Se c'è una persona che ti accompagna, serve [blue]cum[/blue] + ablativo."
+        mnemonic: ""
       },
       {
         q: "Come si dice \"nel giardino\" (stato in luogo)?",
         options: ["in hortum", "in horto", "in horti", "ad hortum"],
         correct: 1,
-        mnemonic: "Stai **fermo** = IN + [green]ablativo[/green]. Se ti **muovi** verso il luogo = IN + accusativo."
+        mnemonic: "\"hortus, horti, m.\" appartiene alla 2ª declinazione con nominativo singolare in **-US**. Il complemento di stato in luogo si forma con **IN** + [green]Ablativo[/green]. \n\n [blue]US[/blue]sciamo [blue]I[/blue]freddoliti dall'[blue]O[/blue]spedale mentre [blue]UM[/blue]berto [blue]E[/blue]ntra in [blue]O[/blue]spedale."
       },
       {
-        q: "Come si dice \"dalla città\" (moto da luogo)?",
-        options: ["ad urbem", "in urbe", "ab urbe", "cum urbe"],
-        correct: 2,
-        mnemonic: "Per uscire **da** un luogo: **ab / ex / de** + ablativo. Tutte e tre vogliono l'ablativo."
-      },
-      {
-        q: "Traduci: Servus gladio pugnat.",
-        options: [
-          "Lo schiavo combatte la spada.",
-          "Lo schiavo combatte con la spada.",
-          "Lo schiavo combatte nella spada.",
-          "Lo schiavo è colpito dalla spada."
-        ],
+        q: "Come si dice \"tramite le ancelle\" (mezzo animato)?",
+        options: ["cum ancellas", "per ancellas", "cum ancellae"],
         correct: 1,
+        mnemonic: "Il complemento di mezzo (animato) si fa con **PER** + [green]Accusativo[/green]."
+      },
+      {
+        q: "Quali di queste frasi latine non ha un complemento di causa efficiente?",
+        options: [
+          "Puella ab agricola laudātur.",
+          "Villa flammā vastātur.",
+          "Oppidum bellō vastābātur.",
+        ],
+        correct: 2,
         mnemonic: "**Gladio** finisce in -O senza preposizione: è un ablativo di [blue]mezzo[/blue], quindi \"con la spada\"."
       }
     ]
