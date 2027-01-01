@@ -237,10 +237,12 @@
       c.innerHTML = "La risposta giusta è " + LETTERS[q.correct] + ": " + fmt(q.options[q.correct]);
       box.appendChild(c);
     }
-    var hook = document.createElement("p");
-    hook.className = "hook";
-    hook.innerHTML = "💡  " + fmt(q.mnemonic);
-    box.appendChild(hook);
+    if (q.mnemonic && String(q.mnemonic).trim() !== "") {
+      var hook = document.createElement("p");
+      hook.className = "hook";
+      hook.innerHTML = "💡  " + fmt(q.mnemonic);
+      box.appendChild(hook);
+    }
     feedbackEl.innerHTML = "";
     feedbackEl.appendChild(box);
 
