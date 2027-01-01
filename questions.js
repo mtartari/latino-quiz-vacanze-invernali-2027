@@ -31,25 +31,25 @@ const QUIZ_DAYS = [
         q: "Che cosa significa \"sunt\"?",
         options: ["essi sono", "egli è", "tu sei", "noi siamo"],
         correct: 0,
-        mnemonic: "**-nt** è la desinenza personale della terza persona plurale ESSI.\ne Le Oche Soccorrono le Tortore con MUSschio e TISane NToniche."
+        mnemonic: "**-nt** è la desinenza personale della terza persona plurale ESSI.\n\n Le Oche Soccorrono le Tortore con MUSschio e TISane NToniche."
       },
       {
         q: "Che cosa significa \"es\"?",
         options: ["egli è", "io sono", "tu sei", "voi siete"],
         correct: 2,
-        mnemonic: "Es è cortissimo, come \"tu\". Es = tu sei."
+        mnemonic: "**-s** è la desinenza personale della seconda persona singolare TU.\n\n Le Oche Soccorrono le Tortore con MUSschio e TISane NToniche."
       },
       {
         q: "Quale parola significa \"voi siete\"?",
         options: ["est", "estis", "sumus", "sum"],
         correct: 1,
-        mnemonic: "Estis ha una S in più, per più persone: VOI."
+        mnemonic: "**-tis** è la desinenza personale della seconda persona plurale VI.\ne\n Le Oche Soccorrono le Tortore con MUSschio e TISane NToniche."
       },
       {
         q: "Completa: Ego ___ puella. (Io sono una ragazza.)",
         options: ["es", "est", "sum", "sunt"],
         correct: 2,
-        mnemonic: "EGO + SUM. Parlano tutti e due di ME: Ego sum."
+        mnemonic: ""
       }
     ]
   },
