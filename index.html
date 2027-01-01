@@ -96,6 +96,8 @@
   .c-green { color: #1f6b2c; font-weight: bold; }
   .c-orange { color: #a04a06; font-weight: bold; }
   .c-purple { color: #6b3fa0; font-weight: bold; }
+  .tbl { border-collapse: collapse; width: 100%; table-layout: fixed; margin: 8px 0; }
+  .tbl td { border: 1px solid var(--line); padding: 4px 6px; vertical-align: top; font-size: 0.9rem; letter-spacing: 0; word-spacing: 0; overflow-wrap: anywhere; }
   [hidden] { display: none !important; }
 </style>
 </head>
@@ -147,10 +149,23 @@
   // **bold**  and  [red]text[/red]  (red, blue, green, orange, purple)
   function fmt(text) {
     var h = String(text).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
-    h = h.replace(/\n/g, "<br>");
-    h = h.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
-    h = h.replace(/\[(red|blue|green|orange|purple)\](.+?)\[\/\1\]/g, '<span class="c-$1">$2</span>');
-    return h;
+    // lines that start with | become table rows: | cell | cell |
+    var html = "", prev = "", rows = [];
+    function addText(t) { html += (prev === "text" ? "<br>" : "") + t; prev = "text"; }
+    function flushTable() {
+      if (rows.length) { html += '<table class="tbl">' + rows.join("") + "</table>"; rows = []; prev = "table"; }
+    }
+    h.split("\n").forEach(function (line) {
+      var t = line.trim();
+      if (t.charAt(0) === "|") {
+        var cells = t.replace(/^\|/, "").replace(/\|$/, "").split("|");
+        rows.push("<tr>" + cells.map(function (c) { return "<td>" + c.trim() + "</td>"; }).join("") + "</tr>");
+      } else { flushTable(); addText(line); }
+    });
+    flushTable();
+    html = html.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+    html = html.replace(/\[(red|blue|green|orange|purple)\](.+?)\[\/\1\]/g, '<span class="c-$1">$2</span>');
+    return html;
   }
 
   function label(date) {

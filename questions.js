@@ -13,6 +13,15 @@
 //             (0 = prima, 1 = seconda, 2 = terza, 3 = quarta)
 //   mnemonic: un breve trucco per ricordare, mostrato dopo la risposta
 //
+// FORMATTAZIONE (in domande, risposte e trucchi):
+//   **grassetto**
+//   [red]rosso[/red]  [blue]blu[/blue]  [green]verde[/green]
+//   [orange]arancione[/orange]  [purple]viola[/purple]
+//   \n  = vai a capo   (\n\n = riga vuota)
+//   TABELLA: ogni riga che inizia con | diventa una riga di tabella
+//   (celle separate da |), per esempio:
+//   "| **rosa** | rosa |\n| **puella** | ragazza |"
+//
 // Attenzione a virgole e virgolette. Ogni elemento finisce con una virgola.
 // ------------------------------------------------------------
 
@@ -106,7 +115,7 @@ const QUIZ_DAYS = [
         mnemonic: "Il lemma è **Dominus, -i, m.** e **-UM** è la desinenza dell'AC singolare per i sostantivi maschili e femminili della 2ª declinazione con tema in **-O**.\n\n [blue]US[/blue]sciamo [blue]I[/blue]freddoliti dall'[blue]O[/blue]spedale mentre [blue]UM[/blue]berto [blue]E[/blue]ntra in [blue]O[/blue]spedale."
       },
       {
-        q: "Qual è il plurale di \"bellum\" (guerra)?",
+        q: "Qual è il nominativo plurale di \"bellum\" (guerra)?",
         options: ["belli", "bellae", "bella", "bellos"],
         correct: 2,
         mnemonic: "**-A** è la desinenza del NO plurale per i sostantivi neutri della 2ª declinazione.\n\n [blue]A[/blue]ngela [blue]ORUM[/blue]ai [blue]IS[/blue]terica [blue]A[/blue]ffila gli [blue]A[/blue]ghi degli [blue]IS[/blue]trici."
@@ -133,37 +142,55 @@ const QUIZ_DAYS = [
   },
   {
     date: "2027-01-04",
-    title: "Presente: amare",
+    title: "Presente: Particolarita della prima declinazione",
     questions: [
       {
-        q: "Che cosa significa \"amo\"?",
-        options: ["tu ami", "io amo", "egli ama", "noi amiamo"],
+        q: "Come si dice \"A Roma e ad Atene\" (complemento di stato in luogo)?",
+        options: ["In Romae et in Athenis", "In Roma et Athenis", "Romae et Athenis", "Romae et Athenae"],
+        correct: 2,
+        mnemonic: "Locativo: nei nomi propri di città e di piccola isola singolari si è mantenuta la desinenza **-i** dell’antico caso locativo indoeuropeo. Aggiunta al tema, questa ha dato origine ad **-ai** e quindi ad **-ae**: Rom**ae** “a Roma”.\n\n Nei nomi propri di città e di piccola isola plurali lo stato in luogo si esprime con l’ablativo semplice: Athen**is** “ad Atene”; Syracus**is** “a Siracusa”."
+      },
+      {
+        q: "Quali di questi gruppi di parole contengono solo Pluralia Tantum della prima declinazione?",
+        options: [
+          "deliciae, divitiae, epǔlae, insidiae, puellae",
+          "deliciae, divitiae, epǔlae, insidiae, minae",
+          "deliciae, divitiae, epǔlae, insidiae, copiae",
+          "deliciae, divitiae, epǔlae, copiae, vigiliae"
+        ],
         correct: 1,
-        mnemonic: "-O finale = \"Oh, sono IO!\" Amo = io amo."
+        mnemonic: "I Pluralia Tantum studiati sono in questa tabella:\n\n| **angustiae**, -ārum | luoghi stretti |\n| **deliciae**, -ārum | delizia |\n| **divitiae**, -ārum | ricchezza |\n| **epŭlae**, -ārum | banchetto |\n| **indutiae**, -ārum | tregua |\n| **insidiae**, -ārum | insidia, agguato |\n| **minae**, -ārum | minaccia |\n| **nuptiae**, -ārum | nozze, matrimonio |\n\n| **Athēnae**, -ārum | Atene |\n| **Cannae**, -ārum | Canne |\n| **Cumae**, -ārum | Cuma |\n| **Syracūsae**, -ārum | Siracusa |\n| **Thebae**, -ārum | Tebe |\n| **Thermopy̆lae**, -ārum | Termopili |"
       },
       {
-        q: "Che cosa significa \"amas\"?",
-        options: ["tu ami", "io amo", "ella ama", "essi amano"],
+        q: "Quale di queste affermazioni è corretta?",
+        options: [
+          "Nei nomi propri di città e di piccola isola plurali lo stato in luogo si esprime con l’ablativo semplice.",
+          "I pluralia tantum hanno il verbo al plurale, che però va sempre tradotto al singolare in italiano.",
+          "I Singularia Tantum (“soltanto singolari”) sono nomi per i quali sono attestate solo forme del singolare. Si tratta in prevalenza di nomi di cose, come casa “casupola” o hasta “lancia”.",
+          "Copia significa abbondanza o gran numero, invece copiae significa sentinelle."
+        ],
         correct: 0,
-        mnemonic: "-S come TU-S: una persona sola. Amas = tu ami."
+        mnemonic: "I Nomi con significato diverso al singolare e al plurale studiati sono questi:\n\n| **singolare** | **plurale** |\n| **copia**, -ae: abbondanza, gran numero | **copiae**, -ārum: truppe |\n| **fortūna**, -ae: sorte, fortuna | **fortūnae**, -ārum: patrimonio, beni |\n| **littĕra**, -ae: lettera dell’alfabeto | **littĕrae**, -ārum: lettera, missiva, letteratura |\n| **opĕra**, -ae: opera, lavoro | **opĕrae**, -ārum: lavori, operai, braccianti |\n| **vigilia**, -ae: turno di guardia | **vigiliae**, -ārum: sentinelle |"
       },
       {
-        q: "Che cosa significa \"amat\"?",
-        options: ["io amo", "tu ami", "egli / ella ama", "noi amiamo"],
-        correct: 2,
-        mnemonic: "-T come \"lui/lei\" (un terzo). Amat = egli ama."
+        q: "Nell’espressione pater familias, familias è un’antica forma di:",
+        options: [
+          "accusativo plurale",
+          "genitivo singolare",
+          "nominativo singolare"
+        ],
+        correct: 1,
+        mnemonic: "Genitivo singolare in **-as**: il nome familia, -ae “famiglia”, accanto all’uscita regolare **-ae**, mantiene la forma più antica [blue]familias[/blue] in alcune formule fisse in unione con pater “padre”, mater “madre”, filius “figlio”, filia “figlia”."
       },
       {
-        q: "Come si dice \"essi amano\"?",
-        options: ["amamus", "amatis", "amat", "amant"],
-        correct: 3,
-        mnemonic: "-NT = LORO. Come sunt: sono (loro), amant: amano."
-      },
-      {
-        q: "Che cosa significa \"laudatis\"?",
-        options: ["essi lodano", "noi lodiamo", "voi lodate", "io lodo"],
-        correct: 2,
-        mnemonic: "-TIS = VOI tutti. Laud- = lodare (pensa a \"lode\")."
+        q: "In latino, i pluralia tantum, quando sono soggetto, hanno il **verbo latino** concordato:",
+        options: [
+          "al plurale",
+          "al singolare",
+          "a volte al plurale, a volte al singolare"
+        ],
+        correct: 0,
+        mnemonic: "I pluralia tantum hanno il verbo al plurale in latino, che però va tradotto al singolare se il soggetto in italiano è al singolare."
       }
     ]
   },
