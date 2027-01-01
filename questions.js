@@ -77,7 +77,7 @@ const QUIZ_DAYS = [
       },
       {
         q: "Che cosa significa \"puellarum\"?",
-        options: ["delle ragazze", "le ragazze", "alle ragazza", "dei ragazzi"],
+        options: ["delle ragazze", "le ragazze", "alle ragazze", "dei ragazzi"],
         correct: 0,
         mnemonic: "**-ARUM** è la desinenza del GE plurale per i sostantivi della 1ª declinazione (c. specificazione: Di chi? Di che cosa?)\n\n L' [blue]AE[/blue]reo no ha [blue]ARUM[/blue]adilli ma [blue]IS[/blue]trici [blue]AS[/blue]siatici [blue]AE[/blue]rodinamici ed [blue]IS[/blue]truiti."
       },
@@ -97,19 +97,19 @@ const QUIZ_DAYS = [
         q: "Come si dice \"dello schiavo\"?",
         options: ["servus", "servi", "servo", "servum"],
         correct: 1,
-        mnemonic: "**-I** è la desinenza del GE singolare per is sostantivi della 2ª declinazione con nominativo in **-US**.\n\n [blue]US[/blue]sciamo [blue]I[/blue]freddoliti dall'[blue]O[/blue]spedale mentre [blue]UM[/blue]berto [blue]E[/blue]ntra in [blue]O[/blue]spedale."
+        mnemonic: "**-I** è la desinenza del GE singolare per i sostantivi della 2ª declinazione con nominativo in **-US**.\n\n [blue]US[/blue]sciamo [blue]I[/blue]freddoliti dall'[blue]O[/blue]spedale mentre [blue]UM[/blue]berto [blue]E[/blue]ntra in [blue]O[/blue]spedale."
       },
       {
         q: "\"Dominum\" è in quale caso?",
         options: ["accusativo singolare", "nominativo singolare", "genitivo plurale", "vocativo singolare"],
         correct: 0,
-        mnemonic: "**-UM** è la desinenza del NO singolare per is sostantivi neutri della 2ª declinazione.\n\n [blue]UM[/blue]berto [blue]I[/blue]llumina l'[blue]O[/blue]rsetto: [blue]UM[/blue]berto [blue]UM[/blue]berto [blue]O[/blue]cchio."
+        mnemonic: "**-UM** è la desinenza del NO singolare per i sostantivi neutri della 2ª declinazione.\n\n [blue]UM[/blue]berto [blue]I[/blue]llumina l'[blue]O[/blue]rsetto: [blue]UM[/blue]berto [blue]UM[/blue]berto [blue]O[/blue]cchio."
       },
       {
         q: "Qual è il plurale di \"bellum\" (guerra)?",
         options: ["belli", "bellae", "bella", "bellos"],
         correct: 2,
-        mnemonic: "**-A** è la desinenza del NO plurale per is sostantivi neutri della 2ª declinazione.\n\n [blue]A[/blue]ngela [blue]ORUM[/blue]ai [blue]IS[/blue]terica [blue]A[/blue]ffila gli [blue]A[/blue]ghi degli [blue]IS[/blue]trici."
+        mnemonic: "**-A** è la desinenza del NO plurale per i sostantivi neutri della 2ª declinazione.\n\n [blue]A[/blue]ngela [blue]ORUM[/blue]ai [blue]IS[/blue]terica [blue]A[/blue]ffila gli [blue]A[/blue]ghi degli [blue]IS[/blue]trici."
       },
       {
         q: "La 2ª declinazione comprende ...",
