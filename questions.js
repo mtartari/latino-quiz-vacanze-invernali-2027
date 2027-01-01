@@ -65,27 +65,27 @@ const QUIZ_DAYS = [
       },
       {
         q: "\"Rosam\" è in quale caso?",
-        options: ["nominativo (soggetto)", "genitivo (di)", "accusativo (oggetto)", "vocativo (chiamata)"],
+        options: ["nominativo (soggetto)", "genitivo (c. specificazione)", "accusativo (c. oggetto)", "vocativo (c. vocazione)"],
         correct: 2,
-        mnemonic: "La -M finale: la cosa \"subisce\". Accusativo = oggetto."
+        mnemonic: "**-AM** è la desinenza dell'AC singolare per i sostantivi della prima declinazione (c. oggetto: Chi? Che Cosa?)\n\n [blue]A[/blue]ngela [blue]AE[/blue]rea l'[blue]AE[/blue]reo mentre [blue]A[/blue]milcare [blue]A[/blue]ggiusta l'[blue]A[/blue]ratro."
       },
       {
         q: "Come si dice \"della ragazza\"?",
         options: ["puella", "puellam", "puellae", "puellas"],
         correct: 2,
-        mnemonic: "Il genitivo singolare è -AE: \"della ragazza\" = puellae."
+        mnemonic: "**-AE** è la desinenza del GE singolare per i sostantivi della prima declinazione (c. specificazione: Di chi? Di che cosa?) \n\n [blue]A[/blue]ngela [blue]AE[/blue]rea l'[blue]AE[/blue]reo mentre [blue]A[/blue]milcare [blue]A[/blue]ggiusta l'[blue]A[/blue]ratro."
       },
       {
         q: "Che cosa significa \"puellarum\"?",
-        options: ["delle ragazze", "le ragazze", "alla ragazza", "la ragazza"],
+        options: ["delle ragazze", "le ragazze", "alle ragazza", "dei ragazzi"],
         correct: 0,
-        mnemonic: "-ARUM = di molte. Pensa a una STANZA piena di ragazze."
+        mnemonic: "**-ARUM** è la desinenza del GE plurale per i sostantivi della prima declinazione (c. specificazione: Di chi? Di che cosa?)\n\n [blue]A[/blue]ngela [blue]AE[/blue]rea l'[blue]AE[/blue]reo mentre [blue]A[/blue]milcare [blue]A[/blue]ggiusta l'[blue]A[/blue]ratro."
       },
       {
         q: "La maggior parte dei nomi della prima declinazione è...",
         options: ["maschile", "femminile", "neutra", "tutte e tre"],
         correct: 1,
-        mnemonic: "Finisce in -A, come i nomi di ragazza: Anna, Giulia, Maria."
+        mnemonic: "Appartengono alla prima declinazione i sostantivi con tema in uscita -A: la maggior parte sono femminili (puella = ragazza), pochi sono maschili (nauta=marinaio); nessuno è neutro."
       }
     ]
   },
