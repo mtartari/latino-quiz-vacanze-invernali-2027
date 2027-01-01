@@ -25,13 +25,13 @@ const QUIZ_DAYS = [
         q: "Che cosa significa \"sumus\"?",
         options: ["io sono", "tu sei", "noi siamo", "essi sono"],
         correct: 2,
-        mnemonic: "SUMUS finisce in -mus = NOI. Come \"siamo\"."
+        mnemonic: "-mus è la desinenza personale della prima persona plurale NOI. Le Oche Soccorrono le Tortore con MUSschio e TISane NToniche."
       },
       {
         q: "Che cosa significa \"sunt\"?",
         options: ["essi sono", "egli è", "tu sei", "noi siamo"],
         correct: 0,
-        mnemonic: "-nt è la desinenza di LORO. Sunt = sono (loro)."
+        mnemonic: "-nt è la desinenza personale della terza persona plurale ESSI. Le Oche Soccorrono le Tortore con MUSschio e TISane NToniche."
       },
       {
         q: "Che cosa significa \"es\"?",
