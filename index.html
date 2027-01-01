@@ -230,7 +230,7 @@
     box.className = "feedback " + (ok ? "good" : "bad");
     var head = document.createElement("p");
     head.className = "head";
-    head.textContent = ok ? "✔ Giusto! Bravo!" : "✘ Non proprio. Va bene così!";
+    head.textContent = ok ? "✔ Giusto! Bravo!" : "✘ Sbagliato! Capisci l'errore.";
     box.appendChild(head);
     if (!ok) {
       var c = document.createElement("p");
@@ -239,7 +239,7 @@
     }
     var hook = document.createElement("p");
     hook.className = "hook";
-    hook.innerHTML = "💡 Trucco per ricordare: " + fmt(q.mnemonic);
+    hook.innerHTML = "💡  " + fmt(q.mnemonic);
     box.appendChild(hook);
     feedbackEl.innerHTML = "";
     feedbackEl.appendChild(box);
