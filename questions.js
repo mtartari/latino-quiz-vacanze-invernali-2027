@@ -114,7 +114,7 @@ const QUIZ_DAYS = [
       {
         q: "La 2ª declinazione comprende ...",
         options: ["nomi maschili, femminili e neutri", "solo nomi maschili", "nomi maschili e pochi femminili", "solo nomi maschili con tema in **-O**"],
-        correct: 1,
+        correct: 0,
         mnemonic: "La 2ª declinazione comprende: a) sostantivi maschili e pochi femminili con tema in **-O** e NO singolare in **-US** e GE singolare in **-I**; b) pochi nomi maschili con NO singolare in **-ER** e un solo nome maschile con NO singolare in **-IR**; c) i nomi neutri con NO singolare in **-UM**."
       },
       {
