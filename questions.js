@@ -18,7 +18,7 @@
 
 const QUIZ_DAYS = [
   {
-    date: "2027-01-02",
+    date: "2027-01-01",
     title: "Il verbo SUM (essere)",
     questions: [
       {
@@ -31,30 +31,30 @@ const QUIZ_DAYS = [
         q: "Che cosa significa \"sunt\"?",
         options: ["essi sono", "egli è", "tu sei", "noi siamo"],
         correct: 0,
-        mnemonic: "**-nt** è la desinenza personale della terza persona plurale ESSI.\n\n Le [blue]O[/blue]che [blue]S[/blue]occorrono le [blue]T[/blue]ortore con [blue]MUS[/blue]schio e [blue]TIS[/blue]ane [blue]NT[/blue]oniche."
+        mnemonic: "**-nt** è la desinenza personale della terza persona plurale ESSI.\ne Le Oche Soccorrono le Tortore con MUSschio e TISane NToniche."
       },
       {
         q: "Che cosa significa \"es\"?",
         options: ["egli è", "io sono", "tu sei", "voi siete"],
         correct: 2,
-        mnemonic: "**-s** è la desinenza personale della seconda persona singolare TU.\n\n Le [blue]O[/blue]che [blue]S[/blue]occorrono le [blue]T[/blue]ortore con [blue]MUS[/blue]schio e [blue]TIS[/blue]ane [blue]NT[/blue]oniche."
+        mnemonic: "Es è cortissimo, come \"tu\". Es = tu sei."
       },
       {
         q: "Quale parola significa \"voi siete\"?",
         options: ["est", "estis", "sumus", "sum"],
         correct: 1,
-        mnemonic: "**-tis** è la desinenza personale della seconda persona plurale VI.\n\n Le [blue]O[/blue]che [blue]S[/blue]occorrono le [blue]T[/blue]ortore con [blue]MUS[/blue]schio e [blue]TIS[/blue]ane [blue]NT[/blue]oniche."
+        mnemonic: "Estis ha una S in più, per più persone: VOI."
       },
       {
         q: "Completa: Ego ___ puella. (Io sono una ragazza.)",
         options: ["es", "est", "sum", "sunt"],
         correct: 2,
-        mnemonic: ""
+        mnemonic: "EGO + SUM. Parlano tutti e due di ME: Ego sum."
       }
     ]
   },
   {
-    date: "2027-01-03",
+    date: "2027-01-02",
     title: "Prima declinazione (rosa, puella)",
     questions: [
       {
@@ -90,7 +90,7 @@ const QUIZ_DAYS = [
     ]
   },
   {
-    date: "2027-01-04",
+    date: "2027-01-03",
     title: "Seconda declinazione (dominus, bellum)",
     questions: [
       {
@@ -126,7 +126,7 @@ const QUIZ_DAYS = [
     ]
   },
   {
-    date: "2027-01-05",
+    date: "2027-01-04",
     title: "Presente: amare",
     questions: [
       {
@@ -162,7 +162,7 @@ const QUIZ_DAYS = [
     ]
   },
   {
-    date: "2027-01-06",
+    date: "2027-01-05",
     title: "Ripasso: parole e frasi",
     questions: [
       {
@@ -204,6 +204,52 @@ const QUIZ_DAYS = [
         options: ["agricola", "puellam", "vocat", "non c'è"],
         correct: 1,
         mnemonic: "Cerca la -M! Puellam = la ragazza che viene chiamata."
+      }
+    ]
+  },
+  {
+    date: "2027-01-06",
+    title: "Complementi in ablativo",
+    questions: [
+      {
+        q: "Come si esprime in latino il complemento di **mezzo** (con che cosa?)",
+        options: [
+          "ablativo senza preposizione",
+          "cum + ablativo",
+          "per + accusativo",
+          "genitivo"
+        ],
+        correct: 0,
+        mnemonic: "Il mezzo è uno strumento: lo usi e basta, senza preposizione. Ablativo **semplice**."
+      },
+      {
+        q: "Come si dice \"con gli amici\" (compagnia)?",
+        options: ["amicis", "cum amicis", "cum amicos", "in amicis"],
+        correct: 1,
+        mnemonic: "**CUM** = CON. Se c'è una persona che ti accompagna, serve [blue]cum[/blue] + ablativo."
+      },
+      {
+        q: "Come si dice \"nel giardino\" (stato in luogo)?",
+        options: ["in hortum", "in horto", "in horti", "ad hortum"],
+        correct: 1,
+        mnemonic: "Stai **fermo** = IN + [green]ablativo[/green]. Se ti **muovi** verso il luogo = IN + accusativo."
+      },
+      {
+        q: "Come si dice \"dalla città\" (moto da luogo)?",
+        options: ["ad urbem", "in urbe", "ab urbe", "cum urbe"],
+        correct: 2,
+        mnemonic: "Per uscire **da** un luogo: **ab / ex / de** + ablativo. Tutte e tre vogliono l'ablativo."
+      },
+      {
+        q: "Traduci: Servus gladio pugnat.",
+        options: [
+          "Lo schiavo combatte la spada.",
+          "Lo schiavo combatte con la spada.",
+          "Lo schiavo combatte nella spada.",
+          "Lo schiavo è colpito dalla spada."
+        ],
+        correct: 1,
+        mnemonic: "**Gladio** finisce in -O senza preposizione: è un ablativo di [blue]mezzo[/blue], quindi \"con la spada\"."
       }
     ]
   }
